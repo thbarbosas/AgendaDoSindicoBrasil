@@ -12,6 +12,9 @@ spec.json:
    "secoes": {"dia": [ids], "andamento": [ids], "semana": [ids],
               "d15": [ids], "d20": [ids], "proximas": [ids]}}
 
+Opcional: "textos": {"proximas": {"rotulo": "...", "titulo": "...", "texto": "..."}}
+para trocar o rótulo, o título ou o texto de uma seção.
+
 Mostra só as seções com eventos, nesta ordem: dia, andamento, semana, d15, d20, proximas.
 O e-mail sai em HTML de e-mail (tabelas e estilos inline, 600 px) e em texto puro.
 """
@@ -149,8 +152,10 @@ def defs_secoes(cfg):
 
 ORDEM = ["dia", "andamento", "semana", "d15", "d20", "proximas"]
 
-def secao_html(agenda, cfg, chave, evs, hoje):
+def secao_html(agenda, cfg, chave, evs, hoje, txt=None):
     rot, cor, cor_t, titulo, texto, aviso = defs_secoes(cfg)[chave]
+    if txt:
+        rot, titulo, texto = txt.get("rotulo", rot), txt.get("titulo", titulo), txt.get("texto", texto)
     nota = ""
     if aviso:
         extra = cfg["d15_extra"] if chave == "d15" else ""
@@ -184,7 +189,7 @@ def gerar(agenda, eventos, spec):
         intro = ("Separamos o evento da sua região que pede atenção agora." if n == 1 else
                  "Separamos os eventos da sua região que pedem atenção agora.")
     preheader = "; ".join(f"{defs_secoes(cfg)[k][3]}: " + ", ".join(e["nome"] for e in v) for k, v in secs.items())[:180]
-    corpo = "".join(secao_html(agenda, cfg, k, v, hoje) for k, v in secs.items())
+    corpo = "".join(secao_html(agenda, cfg, k, v, hoje, (spec.get("textos") or {}).get(k)) for k, v in secs.items())
     rodape = (f"Você recebe este e-mail porque se inscreveu na {titulo_ag} e aceitou o uso dos seus dados para esta agenda e seus lembretes (LGPD). "
               f"Para cancelar e apagar seus dados, responda este e-mail com a palavra <strong>CANCELAR</strong>. "
               f'Para mudar {cfg["mudar"]}, <a href="{cfg["tally"]}" style="color:{LARANJA};font-weight:700;">preencha de novo o formulário</a>.')
@@ -229,6 +234,8 @@ def gerar(agenda, eventos, spec):
     t = [f"{titulo_ag.upper()}", data_txt, "", saud.replace("&#x27;", "'"), intro, ""]
     for k, v in secs.items():
         rot, _, _, titulo, texto, aviso = defs_secoes(cfg)[k]
+        o = (spec.get("textos") or {}).get(k) or {}
+        rot, texto = o.get("rotulo", rot), o.get("texto", texto)
         t += [f"== {rot} ==", texto]
         if aviso: t.append(VIAGEM.upper() + (cfg["d15_extra"].upper() if k == "d15" else ""))
         for e in v:
