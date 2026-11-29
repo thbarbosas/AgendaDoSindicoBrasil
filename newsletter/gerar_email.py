@@ -12,6 +12,7 @@ spec.json:
    "secoes": {"dia": [ids], "andamento": [ids], "semana": [ids],
               "d15": [ids], "d20": [ids], "proximas": [ids]}}
 
+Opcional: "intro": "texto de abertura" (troca o texto padrão).
 Opcional: "textos": {"proximas": {"rotulo": "...", "titulo": "...", "texto": "..."}}
 para trocar o rótulo, o título ou o texto de uma seção.
 
@@ -188,6 +189,7 @@ def gerar(agenda, eventos, spec):
         data_txt = f"Seus lembretes de eventos · {hoje.day} de {MES[hoje.month-1]} de {hoje.year}"
         intro = ("Separamos o evento da sua região que pede atenção agora." if n == 1 else
                  "Separamos os eventos da sua região que pedem atenção agora.")
+    if spec.get("intro"): intro = e_(spec["intro"])
     preheader = "; ".join(f"{defs_secoes(cfg)[k][3]}: " + ", ".join(e["nome"] for e in v) for k, v in secs.items())[:180]
     corpo = "".join(secao_html(agenda, cfg, k, v, hoje, (spec.get("textos") or {}).get(k)) for k, v in secs.items())
     rodape = (f"Você recebe este e-mail porque se inscreveu na {titulo_ag} e aceitou o uso dos seus dados para esta agenda e seus lembretes (LGPD). "
