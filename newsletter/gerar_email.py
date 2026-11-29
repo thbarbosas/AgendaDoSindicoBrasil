@@ -68,7 +68,7 @@ AGENDAS = {
 e_ = html.escape
 def d(s): return dt.date.fromisoformat(s)
 
-ZW = "\u2060"  # word joiner: impede o iPhone de transformar datas em links
+ZW = "&#8288;"  # word joiner: impede o iPhone de transformar datas em links
 
 def nolink(t):
     return t.replace(" de ", " de" + ZW + " ").replace(" a ", " a" + ZW + " ")
@@ -121,7 +121,7 @@ def card(agenda, e, hoje):
     if "Construção" in (e.get("tags") or []): selos += selo("Construção", AMARELO, PRETO)
     resumo = (f'<p style="margin:6px 0 0;font-family:{SERIF};font-size:15px;line-height:1.5;color:{TXT2};">{e_(e["resumo"])}</p>'
               if e.get("resumo") else "")
-    linhas = [("Quando", f"<strong>{e_(nolink(quando(e)))}</strong>"),
+    linhas = [("Quando", f"<strong>{nolink(e_(quando(e)))}</strong>"),
               ("Onde", f"<strong>{e_(e['cidade'])} · {e_(e['uf'])}</strong> — {e_(e.get('local') or 'local a confirmar')}"),
               ("Ingresso", e_(preco))]
     if org_ok(e): linhas.append(("Organização", e_(org_ok(e))))
