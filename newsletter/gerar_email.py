@@ -68,6 +68,11 @@ AGENDAS = {
 e_ = html.escape
 def d(s): return dt.date.fromisoformat(s)
 
+ZW = "\u2060"  # word joiner: impede o iPhone de transformar datas em links
+
+def nolink(t):
+    return t.replace(" de ", " de" + ZW + " ").replace(" a ", " a" + ZW + " ")
+
 def quando(e):
     a, b = d(e["inicio"]), d(e.get("fim") or e["inicio"])
     if b == a:
@@ -89,8 +94,9 @@ def botao(txt, url, cor=LARANJA, cor_txt="#ffffff"):
             f'font-weight:700;color:{cor_txt};text-decoration:none;border-radius:999px;">{txt}</a></td></tr></table>')
 
 def selo(txt, bg, cor, borda=None):
-    return (f'<span style="display:inline-block;background:{bg};border:1px solid {borda or bg};color:{cor};font-size:11px;'
-            f'font-weight:700;padding:2px 9px;border-radius:999px;margin:0 6px 4px 0;">{e_(txt)}</span>')
+    return (f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="display:inline-table;margin:0 6px 6px 0;"><tr>'
+            f'<td bgcolor="{bg}" style="background:{bg};border:1px solid {borda or bg};border-radius:999px;padding:2px 9px;'
+            f'font-family:{FONT};font-size:11px;font-weight:700;color:{cor};">{e_(txt)}</td></tr></table>')
 
 def extras(agenda, e):
     """Linhas específicas de cada agenda: (rótulo, valor)."""
@@ -115,19 +121,19 @@ def card(agenda, e, hoje):
     if "Construção" in (e.get("tags") or []): selos += selo("Construção", AMARELO, PRETO)
     resumo = (f'<p style="margin:6px 0 0;font-family:{SERIF};font-size:15px;line-height:1.5;color:{TXT2};">{e_(e["resumo"])}</p>'
               if e.get("resumo") else "")
-    linhas = [("Quando", f"<strong>{e_(quando(e))}</strong>"),
+    linhas = [("Quando", f"<strong>{e_(nolink(quando(e)))}</strong>"),
               ("Onde", f"<strong>{e_(e['cidade'])} · {e_(e['uf'])}</strong> — {e_(e.get('local') or 'local a confirmar')}"),
               ("Ingresso", e_(preco))]
     if org_ok(e): linhas.append(("Organização", e_(org_ok(e))))
     linhas += [(r, e_(v)) for r, v in extras(agenda, e)]
     meta = "<br>".join(f'<span style="color:{TXT2};">{r}:</span> {v}' for r, v in linhas)
-    return f'''<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid {LINHA};border-radius:16px;margin:0 0 14px;">
-<tr><td style="padding:16px;">
+    return f'''<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="border:1px solid {LINHA};border-radius:16px;margin:0 0 14px;background:#ffffff;">
+<tr><td bgcolor="#ffffff" style="padding:16px;border-radius:16px;">
  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
   <td width="72" valign="top" style="padding-right:14px;">
    <table role="presentation" width="72" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="#FCEBE4" style="border-radius:14px;padding:10px 4px;font-family:{FONT};color:{LARANJA};">
     <div style="font-size:28px;line-height:28px;font-weight:800;">{a.day}</div>
-    <div style="font-size:11px;font-weight:700;letter-spacing:1px;margin-top:4px;">{MES3[a.month-1]} {str(a.year)[2:]}</div>
+    <div style="font-size:11px;font-weight:700;letter-spacing:1px;margin-top:4px;color:{LARANJA};">{MES3[a.month-1]}{ZW} {ZW}{str(a.year)[2:]}</div>
    </td></tr></table>
    <div style="font-family:{FONT};font-size:11px;font-weight:700;color:{TXT2};text-align:center;margin-top:6px;">{falta(e, hoje)}</div>
   </td>
@@ -163,8 +169,8 @@ def secao_html(agenda, cfg, chave, evs, hoje, txt=None):
         nota = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px;"><tr>'
                 f'<td bgcolor="#FFF4CC" style="border-left:5px solid {AMARELO};border-radius:10px;padding:12px 14px;font-family:{FONT};'
                 f'font-size:14px;line-height:1.5;color:{TXT};"><strong>{VIAGEM}{extra}</strong></td></tr></table>')
-    return f'''<tr><td class="px" style="padding:8px 32px 6px;">
- <span style="display:inline-block;background:{cor};color:{cor_t};font-family:{FONT};font-size:11px;font-weight:800;letter-spacing:1.5px;padding:5px 12px;border-radius:999px;">{rot}</span>
+    return f'''<tr><td class="px" bgcolor="#ffffff" style="padding:8px 32px 6px;">
+ <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{cor}" style="background:{cor};border-radius:999px;padding:5px 12px;font-family:{FONT};font-size:11px;font-weight:800;letter-spacing:1.5px;color:{cor_t};line-height:16px;"><span style="color:{cor_t};">{rot}</span></td></tr></table>
  <h2 style="margin:12px 0 4px;font-family:{FONT};font-size:22px;line-height:1.25;font-weight:800;color:{TXT};">{titulo}</h2>
  <p style="margin:0 0 14px;font-family:{SERIF};font-size:16px;line-height:1.5;color:{TXT2};">{texto}</p>
  {nota}
@@ -197,22 +203,24 @@ def gerar(agenda, eventos, spec):
               f'Para mudar {cfg["mudar"]}, <a href="{cfg["tally"]}" style="color:{LARANJA};font-weight:700;">preencha de novo o formulário</a>.')
     page = f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light"><title>{e_(titulo_ag)}</title>
+<meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no"><meta name="x-apple-disable-message-reformatting"><title>{e_(titulo_ag)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<style>@media (max-width:620px){{.wrap{{width:100%!important}}.px{{padding-left:18px!important;padding-right:18px!important}}}}</style>
+<style>:root{{color-scheme:light only;supported-color-schemes:light only}}
+a[x-apple-data-detectors],u+#body a,#MessageViewBody a{{color:inherit!important;text-decoration:none!important;font-size:inherit!important;font-family:inherit!important;font-weight:inherit!important;line-height:inherit!important}}
+@media (max-width:620px){{.wrap{{width:100%!important}}.px{{padding-left:18px!important;padding-right:18px!important}}}}</style>
 </head>
-<body style="margin:0;padding:0;background:{FUNDO};">
+<body id="body" style="margin:0;padding:0;background:{FUNDO};">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;">{e_(preheader)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{FUNDO}"><tr><td align="center" style="padding:24px 10px;">
-<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:20px;overflow:hidden;">
+<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:20px;overflow:hidden;">
  <tr><td bgcolor="{LARANJA}" class="px" style="padding:30px 32px 26px;font-family:{FONT};">
   <div style="font-size:11px;letter-spacing:2px;font-weight:700;color:#ffffff;opacity:.9;">{cfg["kicker"]}</div>
   <div style="margin-top:8px;font-size:32px;line-height:1.05;font-weight:800;color:{PRETO};">Agenda {cfg["artigo"]} <span style="color:#ffffff;">{cfg["nome"]}</span> Brasil</div>
   <div style="width:56px;height:5px;background:{AMARELO};border-radius:3px;margin:14px 0 12px;font-size:0;line-height:0;">&nbsp;</div>
-  <div style="font-family:{SERIF};font-size:16px;color:#ffffff;">{data_txt}</div>
+  <div style="font-family:{SERIF};font-size:16px;color:#ffffff;">{nolink(data_txt)}</div>
  </td></tr>
- <tr><td bgcolor="{LARANJA}" style="font-size:0;line-height:0;"><div style="height:18px;background:#ffffff;border-radius:18px 18px 0 0;">&nbsp;</div></td></tr>
- <tr><td class="px" style="padding:6px 32px 10px;font-family:{FONT};color:{TXT};">
+ <tr><td class="px" bgcolor="#ffffff" style="padding:24px 32px 10px;font-family:{FONT};color:{TXT};">
   <p style="margin:0;font-size:18px;font-weight:700;">{saud}</p>
   <p style="margin:8px 0 0;font-family:{SERIF};font-size:16px;line-height:1.55;color:{TXT2};">{intro}</p>
  </td></tr>
