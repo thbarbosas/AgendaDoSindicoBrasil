@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-11-29T13:46:35-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-11-30T07:47:05-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -4699,6 +4699,70 @@
    "lat": -21.1775,
    "lon": -47.8103,
    "resumo": "Edição do Café com Síndico em Ribeirão Preto, dia de palestras e estandes de expositores do mercado condominial. Gratuito, voltado a síndicos, administradores e equipes de condomínio da região."
+  },
+  {
+   "id": "salao-imobiliario-bahia-17-2026",
+   "nome": "17º Salão Imobiliário da Bahia",
+   "tipo": "Feira",
+   "organizador": "Ademi-BA",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2026-05-06",
+   "fim": "2026-05-21",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "local": "Praça Central do Salvador Shopping",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://muitainformacao.com.br/negocios/salvador-recebe-17o-salao-imobiliario-da-bahia-com-ofertas-exclusivas-e-condicoes-especiais/",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "17ª edição do Salão Imobiliário da Bahia, feira da Ademi-BA no Salvador Shopping com imóveis de construtoras e incorporadoras. Teve condições especiais de compra e palestras e workshops em parceria com a ESPM."
+  },
+  {
+   "id": "salao-imobiliario-bahia-jul-2026",
+   "nome": "Salão Imobiliário da Bahia (julho/agosto 2026)",
+   "tipo": "Feira",
+   "organizador": "Ademi-BA",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2026-07-31",
+   "fim": "2026-08-16",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "local": "Praça Central do Salvador Shopping",
+   "preco": "Gratuito",
+   "gratuito": true,
+   "link": "https://www.correio24horas.com.br/salvador/salao-imobiliario-da-bahia-reune-29-construtoras-e-oferece-credito-facilitado-a-partir-de-sexta-31-em-salvador-0726",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "Nova edição do Salão Imobiliário da Bahia, organizado pela Ademi-BA, com empreendimentos de 29 construtoras e incorporadoras. Aberto ao público, com atendimento para análise de crédito imobiliário."
+  },
+  {
+   "id": "feira-imoveis-jaboatao-2026",
+   "nome": "Feira de Imóveis Jaboatão dos Guararapes 2026",
+   "tipo": "Feira",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2026-05-21",
+   "fim": "2026-05-24",
+   "cidade": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "local": "Estacionamento externo do Shopping Guararapes",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.diariodepernambuco.com.br/amp/economia/2026/05/11714641-feira-de-imoveis-em-jaboatao-reune-2-mil-ofertas.html",
+   "lat": -8.11,
+   "lon": -35.01,
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "Feira imobiliária no Shopping Guararapes com mais de 2 mil ofertas de construtoras e imobiliárias. Teve condições especiais de financiamento, com apoio institucional da Caixa e da Cehab."
   }
  ]
 }
