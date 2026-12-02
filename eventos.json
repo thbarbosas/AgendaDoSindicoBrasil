@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-01T13:50:50-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-02T07:50:44-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -4763,6 +4763,26 @@
     "Construção"
    ],
    "resumo": "Feira imobiliária no Shopping Guararapes com mais de 2 mil ofertas de construtoras e imobiliárias. Teve condições especiais de financiamento, com apoio institucional da Caixa e da Cehab."
+  },
+  {
+   "id": "conexoes-sindicos-ananindeua-2026",
+   "nome": "Conexões 2026 – Encontro de Gestão Condominial",
+   "tipo": "Encontro",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-11-28",
+   "fim": "2026-11-28",
+   "cidade": "Ananindeua",
+   "uf": "PA",
+   "local": "Holiday Inn Express Belém Ananindeua",
+   "preco": "Consulte a organização",
+   "gratuito": false,
+   "link": "https://diariodopara.com.br/noticias/conexoes-2026-traz-formato-inedito-com-laboratorios-praticos-e-premio-sindico-do-ano/",
+   "lat": -1.3656,
+   "lon": -48.3722,
+   "resumo": "Encontro de gestão condominial na Grande Belém, às vésperas do Dia do Síndico, com oficinas práticas sobre orçamento, regras fiscais, segurança do trabalho e mediação. Para síndicos e gestores, com networking e entrega do Prêmio Síndico do Ano."
   }
  ]
 }
