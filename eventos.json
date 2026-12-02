@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-02T07:50:44-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-02T13:47:05-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -4783,6 +4783,27 @@
    "lat": -1.3656,
    "lon": -48.3722,
    "resumo": "Encontro de gestão condominial na Grande Belém, às vésperas do Dia do Síndico, com oficinas práticas sobre orçamento, regras fiscais, segurança do trabalho e mediação. Para síndicos e gestores, com networking e entrega do Prêmio Síndico do Ano."
+  },
+  {
+   "id": "encontro-itinerante-vinhedo-rede-condominial-2026",
+   "nome": "1º Encontro Itinerante de Vinhedo: Impactos da Reforma Tributária e Lei Manuela",
+   "tipo": "Encontro",
+   "organizador": "Rede Condominial",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-05-16",
+   "fim": "2026-05-16",
+   "cidade": "Vinhedo",
+   "uf": "SP",
+   "local": "Hotel Plaza Vinhedo",
+   "preco": "Gratuito (inscrição pelo Sympla)",
+   "gratuito": true,
+   "link": "https://horacampinas.com.br/evento-gratuito-em-vinhedo-aborda-impactos-da-reforma-tributaria-para-condominios/",
+   "lat": -23.03,
+   "lon": -46.98,
+   "resumo": "Encontro gratuito da Rede Condominial em Vinhedo para síndicos e administradores de condomínios. Debateu os impactos da reforma tributária nos custos dos condomínios e a Lei Manuela, de segurança em piscinas."
   }
  ]
 }
