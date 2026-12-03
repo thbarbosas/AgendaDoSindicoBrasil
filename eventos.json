@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-03T07:52:37-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-03T13:56:35-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -4906,6 +4906,48 @@
     "Construção"
    ],
    "resumo": "Encontro do mercado imobiliário alagoano promovido pela Ademi-AL e pelo Creci-AL, com correalização do Sinduscon-AL. Voltado a construtores, incorporadores e corretores, com palestras sobre tendências e networking."
+  },
+  {
+   "id": "fnnic-x-belem-2026",
+   "nome": "X Encontro do Fórum Norte e Nordeste da Indústria da Construção (FNNIC)",
+   "tipo": "Encontro",
+   "organizador": "FNNIC",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2026-03-09",
+   "fim": "2026-03-10",
+   "cidade": "Belém",
+   "uf": "PA",
+   "local": "Centro Cultural Caixa, complexo Porto Futuro II",
+   "preco": "Gratuito (inscrição na Sympla)",
+   "gratuito": true,
+   "link": "https://www.guaranyjunior.com.br/2026/02/18/com-palestra-de-zico-belem-recebe-o-x-encontro-do-forum-norte-e-nordeste-da-industria-da-construcao-inscricoes-gratuitas-estao-abertas/",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "Décima edição do encontro do Fórum Norte e Nordeste da Indústria da Construção, em Belém. Reúne construtores, incorporadores, poder público e bancos dos 16 estados das duas regiões."
+  },
+  {
+   "id": "fnnic-xi-natal-2026",
+   "nome": "XI Encontro do Fórum Norte e Nordeste da Indústria da Construção (FNNIC)",
+   "tipo": "Encontro",
+   "organizador": "FNNIC / Sinduscon-RN",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2026-12-09",
+   "fim": "2026-12-11",
+   "cidade": "Natal",
+   "uf": "RN",
+   "local": "Local a confirmar (abertura em 10/12, às 9h)",
+   "preco": "Inscrição na Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/xi-encontro-do-forum-norte-nordeste-da-industria-da-construcao-natal-rn/3653450",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "11ª edição do Fórum Norte e Nordeste da Indústria da Construção, pela primeira vez em Natal, com parceria do Sinduscon-RN. Reúne autoridades, construtores, incorporadores e especialistas do Norte e Nordeste."
   }
  ]
 }
