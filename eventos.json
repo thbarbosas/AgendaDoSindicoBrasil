@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-02T13:47:05-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-03T07:52:37-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -4804,6 +4804,108 @@
    "lat": -23.03,
    "lon": -46.98,
    "resumo": "Encontro gratuito da Rede Condominial em Vinhedo para síndicos e administradores de condomínios. Debateu os impactos da reforma tributária nos custos dos condomínios e a Lei Manuela, de segurança em piscinas."
+  },
+  {
+   "id": "dia-do-sindico-secovi-ba-2026",
+   "nome": "Café da Manhã do Dia do Síndico – Secovi BA 2026",
+   "tipo": "Encontro",
+   "organizador": "Secovi BA",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2026-11-30",
+   "fim": "2026-11-30",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "local": "Espaço Mário Cravo, Casa do Comércio (Caminho das Árvores)",
+   "preco": "Gratuito, com confirmação prévia na Sympla",
+   "gratuito": true,
+   "link": "https://muitainformacao.com.br/cidades/dia-do-sindico-secovi-ba-reune-gestores-condominiais-para-debate-sobre-reforma-tributaria-e-fim-da-escala-6x1/",
+   "resumo": "Café da manhã do Secovi BA em comemoração ao Dia do Síndico, em Salvador. Reúne síndicos baianos em palestras sobre reforma tributária, direito condominial e fim da escala 6x1."
+  },
+  {
+   "id": "seminario-condominios-na-pratica-gv-2026",
+   "nome": "1º Seminário Condomínios na Prática: decisões, riscos e responsabilidades",
+   "tipo": "Seminário",
+   "organizador": "OAB-MG (Comissão de Direito Condominial)",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-06-23",
+   "fim": "2026-06-23",
+   "cidade": "Governador Valadares",
+   "uf": "MG",
+   "local": "A confirmar",
+   "preco": "Não informado",
+   "gratuito": false,
+   "link": "https://sindicojf.com.br/todas/quem-disse-que-o-interior-nao-discute-o-futuro-um-seminario-em-gv-provou-o-contrario/",
+   "lat": -18.85,
+   "lon": -41.95,
+   "resumo": "Seminário da Comissão de Direito Condominial da OAB-MG com a subseção de Governador Valadares e apoio do Sindicon-MG. Voltado a síndicos, advogados, contadores e gestores, com palestras sobre gestão financeira, reforma tributária e tecnologia."
+  },
+  {
+   "id": "sindiconecta-matias-barbosa-2026",
+   "nome": "SindiConecta 2026 (1ª edição)",
+   "tipo": "Encontro",
+   "organizador": "Sindicon Juiz de Fora",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-05-16",
+   "fim": "2026-05-16",
+   "cidade": "Matias Barbosa",
+   "uf": "MG",
+   "local": "Pousada Lagos das Pedras",
+   "preco": "Não informado",
+   "gratuito": false,
+   "link": "https://sindicojf.com.br/administracao-condominial/sindiconecta-inova-o-mercado/",
+   "lat": -21.87,
+   "lon": -43.32,
+   "resumo": "Primeira edição do SindiConecta, encontro de capacitação do Sindicato dos Condomínios de Juiz de Fora e região. Reuniu síndicos, gestores e administradoras em palestras sobre NR-1 e recarga de carros elétricos, com networking."
+  },
+  {
+   "id": "conexao-fndi-sp-2026",
+   "nome": "Conexão FNDI – O Futuro do Ecossistema Imobiliário",
+   "tipo": "Encontro",
+   "organizador": "Fórum Nacional de Desenvolvimento Imobiliário (FNDI)",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2026-11-11",
+   "fim": "2026-11-11",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "A confirmar",
+   "preco": "Não informado",
+   "gratuito": false,
+   "link": "https://cbic.org.br/cbic-participa-do-conexao-fndi-que-reune-liderancas-do-mercado-imobiliario-em-sao-paulo/",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "Encontro promovido pelas seis entidades do Fórum Nacional de Desenvolvimento Imobiliário, com participação da CBIC. Reúne lideranças do mercado imobiliário, da construção, do setor financeiro e do registro de imóveis."
+  },
+  {
+   "id": "immobi-connection-maceio-2026",
+   "nome": "Immobi Connection 2026",
+   "tipo": "Encontro",
+   "organizador": "Ademi-AL e Creci-AL",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2026-10-15",
+   "fim": "2026-10-15",
+   "cidade": "Maceió",
+   "uf": "AL",
+   "local": "Hotel Jatiúca",
+   "preco": "Não informado",
+   "gratuito": false,
+   "link": "https://cbic.org.br/ademi-al-immobi-connection-acontece-nesta-quinta-e-reune-especialistas-do-mercado-imobiliario-em-maceio/",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "Encontro do mercado imobiliário alagoano promovido pela Ademi-AL e pelo Creci-AL, com correalização do Sinduscon-AL. Voltado a construtores, incorporadores e corretores, com palestras sobre tendências e networking."
   }
  ]
 }
