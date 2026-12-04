@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-03T13:56:35-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-04T07:50:22-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -14,21 +14,20 @@
     "Síndicos",
     "Administradoras"
    ],
-   "inicio": "2027-10-01",
-   "fim": "2027-10-31",
-   "dataAprox": "Outubro de 2027 (data exata a confirmar)",
+   "inicio": "2027-06-26",
+   "fim": "2027-06-26",
    "cidade": "São Paulo",
    "uf": "SP",
-   "local": "A confirmar",
-   "preco": "A confirmar",
-   "gratuito": false,
-   "link": "https://sindexpo.com.br/",
+   "local": "Centro de Eventos São Luís, Rua Luís Coelho, 323, Consolação",
+   "preco": "Gratuito, com inscrição na Sympla",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/sindexpo-sao-paulo-2027-feira-de-negocios-para-sindicos-e-condominios/3654791",
    "organizador": "SindExpo",
    "resumo": "Edição 2027 da SindExpo em São Paulo, feira de produtos e serviços para condomínios com palestras gratuitas. É uma das principais vitrines do setor para síndicos, administradoras e fornecedores."
   },
   {
    "id": "sindexpo-poa-2027",
-   "nome": "SindExpo Porto Alegre 2027",
+   "nome": "SindExpo Porto Alegre 2027 – Edição 10 Anos",
    "tipo": "Feira",
    "publico": [
     "Síndicos",
@@ -38,10 +37,10 @@
    "fim": "2027-07-24",
    "cidade": "Porto Alegre",
    "uf": "RS",
-   "local": "BarraShoppingSul",
-   "preco": "A confirmar",
-   "gratuito": false,
-   "link": "https://sindexpo.com.br/",
+   "local": "Barra Shopping Sul",
+   "preco": "Gratuito, com inscrição na Sympla",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/sindexpo-porto-alegre-2027-edicao-10-anos-feira-de-negocios-para-sindicos-e-condominios/3654873",
    "organizador": "SindExpo",
    "resumo": "Edição 2027 da SindExpo em Porto Alegre, feira de produtos e serviços para condomínios com palestras gratuitas. É uma das principais vitrines do setor para síndicos, administradoras e fornecedores."
   },
@@ -89,15 +88,14 @@
     "Síndicos",
     "Administradoras"
    ],
-   "inicio": "2027-04-01",
-   "fim": "2027-04-30",
-   "dataAprox": "Abril de 2027 (data exata a confirmar)",
+   "inicio": "2027-04-10",
+   "fim": "2027-04-10",
    "cidade": "Brasília",
    "uf": "DF",
-   "local": "A confirmar",
-   "preco": "A confirmar",
-   "gratuito": false,
-   "link": "https://sindexpo.com.br/",
+   "local": "Brasília Imperial Eventos",
+   "preco": "Gratuito, com inscrição na Sympla",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/sindexpo-brasilia-2027-feira-de-negocios-para-sindicos-e-condominios/3654880",
    "organizador": "SindExpo",
    "resumo": "Edição 2027 da SindExpo em Brasília, feira de produtos e serviços para condomínios com palestras gratuitas. É uma das principais vitrines do setor para síndicos, administradoras e fornecedores."
   },
@@ -4948,6 +4946,66 @@
     "Construção"
    ],
    "resumo": "11ª edição do Fórum Norte e Nordeste da Indústria da Construção, pela primeira vez em Natal, com parceria do Sinduscon-RN. Reúne autoridades, construtores, incorporadores e especialistas do Norte e Nordeste."
+  },
+  {
+   "id": "conexao-imobiliaria-secovi-2027",
+   "nome": "Conexão Imobiliária Secovi-SP 2027",
+   "tipo": "Congresso",
+   "organizador": "Secovi-SP",
+   "publico": [
+    "Incorporadoras",
+    "Administradoras"
+   ],
+   "inicio": "2027-11-10",
+   "fim": "2027-11-10",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Milenium Centro de Convenções, Rua Dr. Bacelar, 1.043, Vila Clementino",
+   "preco": "Lote promocional: R$ 640 (demais interessados)",
+   "precoValor": 640,
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/conexao-imobiliaria-secovi-sp-2027/3674912",
+   "resumo": "Edição 2027 do Conexão Imobiliária, evento do Secovi-SP para quem atua em imobiliárias e intermediação. Reúne diretores, gerentes e corretores em painéis temáticos, sala de conexões e networking."
+  },
+  {
+   "id": "condo-meeting-secovi-sorocaba-ia-2026",
+   "nome": "Condo Meeting Secovi-SP em Sorocaba: Inteligência Artificial na Gestão de Condomínios",
+   "tipo": "Encontro",
+   "organizador": "Secovi-SP",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-10-22",
+   "fim": "2026-10-22",
+   "cidade": "Sorocaba",
+   "uf": "SP",
+   "local": "Auditório do Ciesp Sorocaba, Av. Eng. Carlos Reinaldo Mendes, 3260",
+   "preco": "Gratuito",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/condo-meeting-secovi-sp-em-sorocaba-inteligencia-artificial-na-gestao-de-condominios-e-associacoes/3588069",
+   "resumo": "Palestra do Secovi-SP em Sorocaba sobre o uso de inteligência artificial na gestão de condomínios e associações. Aborda segurança, proteção de dados e o Estatuto da Segurança Privada para síndicos e administradores."
+  },
+  {
+   "id": "sindicos-em-acao-jf-3-2026",
+   "nome": "Síndicos em Ação – 3ª Edição",
+   "tipo": "Workshop",
+   "organizador": "Liacon Administradora de Condomínios",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-09-19",
+   "fim": "2026-09-19",
+   "cidade": "Juiz de Fora",
+   "uf": "MG",
+   "local": "Trade Hotel",
+   "preco": "Consulte a Sympla (doação de 1 litro de leite)",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/sindicos-em-acao-3-edicao/3494349",
+   "lat": -21.76,
+   "lon": -43.35,
+   "resumo": "Terceira edição do workshop Síndicos em Ação em Juiz de Fora, organizado pela Liacon. São 8 horas de palestras sobre liderança, finanças, segurança e conflitos para síndicos, conselheiros e administradoras, com coquetel de networking."
   }
  ]
 }
