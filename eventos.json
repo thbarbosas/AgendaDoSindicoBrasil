@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-04T07:50:22-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-04T13:45:52-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -356,7 +356,7 @@
    "local": "Indaiá Eventos",
    "preco": "Só para convidados (lista de espera)",
    "gratuito": false,
-   "link": "https://fila.sympla.com.br/list/30951",
+   "link": "https://www.sympla.com.br/evento/sindexpo-day-um-evento-exclusivo-para-quem-decide-o-futuro-dos-condominios/3615820",
    "organizador": "SindExpo",
    "resumo": "Versão compacta da SindExpo em Itapema, com um dia de palestras e expositores. Voltada a síndicos do litoral catarinense, com foco em soluções práticas para o dia a dia do condomínio."
   },
@@ -5006,6 +5006,43 @@
    "lat": -21.76,
    "lon": -43.35,
    "resumo": "Terceira edição do workshop Síndicos em Ação em Juiz de Fora, organizado pela Liacon. São 8 horas de palestras sobre liderança, finanças, segurança e conflitos para síndicos, conselheiros e administradoras, com coquetel de networking."
+  },
+  {
+   "id": "encontro-rede-condominial-8-campinas-2026",
+   "nome": "8º Encontro Rede Condominial: Reforma Tributária nos condomínios",
+   "tipo": "Encontro",
+   "organizador": "Rede Condominial",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-11-14",
+   "fim": "2026-11-14",
+   "cidade": "Campinas",
+   "uf": "SP",
+   "local": "King Coworking",
+   "preco": "Gratuito (inscrição na Sympla)",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/8-encontro-rede-condominial/3586092",
+   "resumo": "Oitava edição do encontro da Rede Condominial em Campinas, com café da manhã e conteúdo sobre o que muda com a Reforma Tributária nos condomínios. Voltado a síndicos, administradoras e profissionais da gestão condominial."
+  },
+  {
+   "id": "dia-do-sindico-secovi-sc-balneario-camboriu-2026",
+   "nome": "Dia do Síndico Secovi SC – Roda de conversa Proteção Mora ao Lado",
+   "tipo": "Encontro",
+   "organizador": "Secovi SC",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2026-11-26",
+   "fim": "2026-11-26",
+   "cidade": "Balneário Camboriú",
+   "uf": "SC",
+   "local": "Sede do Secovi SC",
+   "preco": "Consulte a Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/dia-do-sindico/3634448",
+   "resumo": "Encontro do Secovi SC para celebrar o Dia do Síndico, com roda de conversa sobre o projeto Proteção Mora ao Lado, do MPSC, contra a violência à mulher nos condomínios. Para síndicos, com coquetel de confraternização."
   }
  ]
 }
