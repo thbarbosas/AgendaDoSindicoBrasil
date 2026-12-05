@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-04T13:45:52-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-05T07:50:46-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5043,6 +5043,48 @@
    "gratuito": false,
    "link": "https://www.sympla.com.br/evento/dia-do-sindico/3634448",
    "resumo": "Encontro do Secovi SC para celebrar o Dia do Síndico, com roda de conversa sobre o projeto Proteção Mora ao Lado, do MPSC, contra a violência à mulher nos condomínios. Para síndicos, com coquetel de confraternização."
+  },
+  {
+   "id": "cex-rj-petropolis-2026",
+   "nome": "CEX RJ Petrópolis (CEX RJ na Serra)",
+   "tipo": "Encontro",
+   "organizador": "CEX",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-04-10",
+   "fim": "2026-04-10",
+   "cidade": "Petrópolis",
+   "uf": "RJ",
+   "local": "Locanda Centro Histórico, Av. Ipiranga, 439, Centro",
+   "preco": "Consulte o link",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/cex-rj-petropolis/3316589",
+   "lat": -22.505,
+   "lon": -43.178,
+   "resumo": "Encontro regional do mercado condominial na serra fluminense, com painéis sobre convivência, Airbnb, tecnologia e riscos trabalhistas. Voltado a síndicos, advogados, administradoras e gestores condominiais."
+  },
+  {
+   "id": "conexao-jua-3-nova-iguacu-2026",
+   "nome": "Conexão JUA – 3ª Edição",
+   "tipo": "Encontro",
+   "organizador": "JUA",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-03-31",
+   "fim": "2026-03-31",
+   "cidade": "Nova Iguaçu",
+   "uf": "RJ",
+   "local": "Nova Iguaçu (endereço na página do evento)",
+   "preco": "Consulte o link",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/conexao-jua-3-edicao/3344548",
+   "lat": -22.759,
+   "lon": -43.451,
+   "resumo": "Encontro promovido pela JUA para síndicos, conselheiros e parceiros, com troca de experiências sobre gestão condominial. Apresenta serviços, tecnologia e casos práticos para uma administração mais eficiente e transparente."
   }
  ]
 }
