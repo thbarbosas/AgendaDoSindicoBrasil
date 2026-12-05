@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-05T07:50:46-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-05T13:45:33-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5085,6 +5085,24 @@
    "lat": -22.759,
    "lon": -43.451,
    "resumo": "Encontro promovido pela JUA para síndicos, conselheiros e parceiros, com troca de experiências sobre gestão condominial. Apresenta serviços, tecnologia e casos práticos para uma administração mais eficiente e transparente."
+  },
+  {
+   "id": "imersao-sindicatura-profissional-brasilia-2026",
+   "nome": "Imersão Sindicatura Profissional",
+   "tipo": "Workshop",
+   "organizador": "É de Casa Sindicatura Profissional e Academia do Síndico",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2026-11-23",
+   "fim": "2026-11-25",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "local": "Cowmeia Coworking, Águas Claras",
+   "preco": "Gratuito, com inscrição na Sympla",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/imersao-sindicatura-profissional/3646403",
+   "resumo": "Imersão gratuita em dois encontros noturnos (23 e 25/11), da É de Casa Sindicatura Profissional e da Academia do Síndico. Para síndicos moradores e profissionais, com aulas sobre liderança, legislação trabalhista, contabilidade e convenção."
   }
  ]
 }
