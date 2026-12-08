@@ -1,6 +1,6 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-05T13:45:33-03:00",
+  "atualizadoEm": "2026-12-08T13:50:36-03:00",
   "turno": "tarde",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
@@ -5103,6 +5103,103 @@
    "gratuito": true,
    "link": "https://www.sympla.com.br/evento/imersao-sindicatura-profissional/3646403",
    "resumo": "Imersão gratuita em dois encontros noturnos (23 e 25/11), da É de Casa Sindicatura Profissional e da Academia do Síndico. Para síndicos moradores e profissionais, com aulas sobre liderança, legislação trabalhista, contabilidade e convenção."
+  },
+  {
+   "id": "hub-day-contagem-2026",
+   "nome": "HUB DAY – 1º Encontro Anual HUB dos Síndicos",
+   "tipo": "Encontro",
+   "organizador": "HUB dos Síndicos",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-12-11",
+   "fim": "2026-12-11",
+   "cidade": "Contagem",
+   "uf": "MG",
+   "local": "Multispace, R. Andrômeda, 367, Jardim Riacho das Pedras",
+   "preco": "R$ 136,36 + taxa (ingresso único)",
+   "precoValor": 136.36,
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/hub-day-1-encontro-anual-hub-dos-sindicos-conectando-quem-gere-a-quem-faz-acontecer/3642125",
+   "lat": -19.93,
+   "lon": -44.05,
+   "resumo": "Primeiro encontro anual da HUB dos Síndicos, em Contagem, unindo síndicos, gestores e fornecedores do mercado condominial. Tem palestras sobre governança, custos, tecnologia e segurança, além de networking."
+  },
+  {
+   "id": "summit-condominial-farroupilha-2026",
+   "nome": "Summit Condominial 2026",
+   "tipo": "Summit",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-12-10",
+   "fim": "2026-12-10",
+   "cidade": "Farroupilha",
+   "uf": "RS",
+   "local": "CICS – Câmara de Indústria, Comércio, Serviços e Agronegócios de Farroupilha",
+   "preco": "R$ 40",
+   "precoValor": 40,
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/summit-condominial-2026/3625745",
+   "lat": -29.22,
+   "lon": -51.35,
+   "resumo": "Encontro do mercado condominial na Serra Gaúcha para síndicos, administradoras, conselheiros e empresas. Reúne palestras sobre tendências da gestão, contato com fornecedores e networking."
+  },
+  {
+   "id": "cafe-condominial-5-bh-2026",
+   "nome": "5º Café Condominial",
+   "tipo": "Encontro",
+   "organizador": "AMADI, ANACON e SINDICON",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-12-16",
+   "fim": "2026-12-16",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "local": "Auditório da AMAGIS, R. Albita, 194, Cruzeiro",
+   "preco": "Consulte o site (inscrição pela Sympla)",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/5-cafe-condominial/3669380",
+   "resumo": "Encontro de fim de ano do mercado condominial mineiro, realizado por AMADI, ANACON e SINDICON com apoio da OAB/MG. Reúne advogados, síndicos e administradores para networking e troca sobre direito e gestão condominial."
+  },
+  {
+   "id": "encontro-missao-sindico-3-sp-2027",
+   "nome": "3º Encontro Missão Síndico 2027",
+   "tipo": "Encontro",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2027-01-16",
+   "fim": "2027-01-16",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Av. Padre Francisco de Toledo, 605, Artur Alvim",
+   "preco": "Gratuito, com inscrição na Sympla",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/3-encontro-missao-sindico-2027/3671474",
+   "resumo": "Primeiro encontro do ano para síndicos, subsíndicos, conselheiros e fornecedores do setor condominial em São Paulo. Tem palestras, painel sobre tendências do setor, networking e sorteios."
+  },
+  {
+   "id": "workshop-sindicatura-inteligente-df-2027",
+   "nome": "Workshop Sindicatura Inteligente (Academia do Síndico)",
+   "tipo": "Workshop",
+   "organizador": "Academia do Síndico",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2027-01-30",
+   "fim": "2027-01-30",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "local": "Cowmeia Coworking, Águas Claras",
+   "preco": "Gratuito (ingresso VIP na Sympla)",
+   "gratuito": true,
+   "link": "https://www.sympla.com.br/evento/academia-do-sindico-workshop-sindicatura-inteligente/3662654",
+   "resumo": "Workshop da Academia do Síndico em Águas Claras, aula magna do curso Síndicos por Propósito. Aborda IA na gestão condominial, comunicação, liderança e prospecção de condomínios para síndicos."
   }
  ]
 }
