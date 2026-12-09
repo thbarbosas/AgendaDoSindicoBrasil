@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-08T13:50:36-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-09T07:57:02-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -4377,13 +4377,14 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "local": "Centro Sul Convenções",
-   "preco": "Construpass e Construpass VIP; pré-venda a partir de 23/11/2026 (consulte o site oficial)",
+   "preco": "Construpass em pré-venda a R$ 1.118,56 (clientes Sienge R$ 838,92); há também Construpass VIP",
    "gratuito": false,
    "link": "https://sienge.com.br/construsummit/",
    "tags": [
     "Construção"
    ],
-   "resumo": "Construsummit 2027, congresso da Sienge sobre gestão e tecnologia para construtoras e incorporadoras. Foco em produtividade de obra, indicadores e inovação no mercado imobiliário."
+   "resumo": "Construsummit 2027, congresso da Sienge sobre gestão e tecnologia para construtoras e incorporadoras. Foco em produtividade de obra, indicadores e inovação no mercado imobiliário.",
+   "precoValor": 1118.56
   },
   {
    "id": "forum-nacional-gestao-condominial-poa-2026",
@@ -4934,11 +4935,11 @@
    "publico": [
     "Incorporadoras"
    ],
-   "inicio": "2026-12-09",
+   "inicio": "2026-12-10",
    "fim": "2026-12-11",
    "cidade": "Natal",
    "uf": "RN",
-   "local": "Local a confirmar (abertura em 10/12, às 9h)",
+   "local": "Casa da Indústria (Sistema FIERN), Av. Senador Salgado Filho, 1845",
    "preco": "Inscrição na Sympla",
    "gratuito": false,
    "link": "https://www.sympla.com.br/evento/xi-encontro-do-forum-norte-nordeste-da-industria-da-construcao-natal-rn/3653450",
@@ -5200,6 +5201,66 @@
    "gratuito": true,
    "link": "https://www.sympla.com.br/evento/academia-do-sindico-workshop-sindicatura-inteligente/3662654",
    "resumo": "Workshop da Academia do Síndico em Águas Claras, aula magna do curso Síndicos por Propósito. Aborda IA na gestão condominial, comunicação, liderança e prospecção de condomínios para síndicos."
+  },
+  {
+   "id": "trilha-sindicos-valor-florianopolis-2026",
+   "nome": "Trilha dos Síndicos de Valor",
+   "tipo": "Encontro",
+   "organizador": "Síndicos de Valor",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2026-11-07",
+   "fim": "2026-11-07",
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "local": "Trilha da Costa da Lagoa (saída no Canto dos Araçás)",
+   "preco": "Valor não informado na Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/trilha-dos-sindicos-de-valor/3632456",
+   "resumo": "Trilha de 5 km na Costa da Lagoa organizada pelo Síndicos de Valor. Encontro ao ar livre para síndicos e parceiros do mercado condominial fazerem networking."
+  },
+  {
+   "id": "glass-south-america-esquadria-2027",
+   "nome": "Glass South America e E-Squadria Show 2027",
+   "tipo": "Feira",
+   "organizador": "NürnbergMesse Brasil / Abravidro",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2027-09-08",
+   "fim": "2027-09-11",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Distrito Anhembi",
+   "preco": "Credenciamento pelo site oficial (entrada gratuita na edição de 2025)",
+   "gratuito": false,
+   "link": "https://home.glassexpo.com.br/",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "Feiras simultâneas de vidro, esquadrias e fachadas, organizadas pela NürnbergMesse Brasil com a Abravidro. Voltadas a vidraceiros, arquitetos, engenheiros e demais profissionais da construção."
+  },
+  {
+   "id": "porter-summit-2027",
+   "nome": "Porter Summit 2027",
+   "tipo": "Summit",
+   "organizador": "Porter",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2027-11-13",
+   "fim": "2027-11-13",
+   "cidade": "São José",
+   "uf": "SC",
+   "local": "Arena Opus",
+   "preco": "Ingressos ainda não anunciados",
+   "gratuito": false,
+   "link": "https://porter.com.br/porter-summit-2026-licoes/",
+   "lat": -27.6,
+   "lon": -48.63,
+   "resumo": "Sexta edição do Porter Summit, evento anual da Porter sobre portaria remota, tecnologia e gestão de condomínios. Reúne síndicos e administradoras na Arena Opus, em São José (SC)."
   }
  ]
 }
