@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-09T07:57:02-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-09T13:49:38-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5261,6 +5261,27 @@
    "lat": -27.6,
    "lon": -48.63,
    "resumo": "Sexta edição do Porter Summit, evento anual da Porter sobre portaria remota, tecnologia e gestão de condomínios. Reúne síndicos e administradoras na Arena Opus, em São José (SC)."
+  },
+  {
+   "id": "forum-sindicos-bento-goncalves-3-2026",
+   "nome": "3º Fórum dos Síndicos e 1ª Feira de Negócios de Bento Gonçalves",
+   "tipo": "Encontro",
+   "organizador": "Tomasi Condomínios",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-11-30",
+   "fim": "2026-11-30",
+   "cidade": "Bento Gonçalves",
+   "uf": "RS",
+   "local": "CIC Bento Gonçalves",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.pautaserrana.com/post/f%C3%B3rum-de-s%C3%ADndicos-re%C3%BAne-cerca-de-150-pessoas-e-estreia-feira-de-neg%C3%B3cios-em-bento-gon%C3%A7alves",
+   "lat": -29.17,
+   "lon": -51.52,
+   "resumo": "Fórum realizado no Dia do Síndico pela Tomasi Condomínios na Serra Gaúcha, voltado a síndicos e gestores condominiais. Nesta edição estreou uma feira de negócios com fornecedores do setor."
   }
  ]
 }
