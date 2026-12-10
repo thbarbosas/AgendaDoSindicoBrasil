@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-10T07:50:09-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-10T13:45:27-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5357,6 +5357,46 @@
    "gratuito": false,
    "link": "https://www.sympla.com.br/evento/papo-com-sindico-centrimoveis-apresentacao-getninjas-preco-fechado/3677491",
    "resumo": "Café da manhã da administradora Centrimóveis com síndicos na Tijuca. Inclui apresentação do serviço GetNinjas Preço Fechado, que conecta moradores a profissionais, e networking."
+  },
+  {
+   "id": "dia-do-sindico-prestativa-volta-redonda-2026",
+   "nome": "Dia do Síndico 2026 – Grupo Prestativa",
+   "tipo": "Encontro",
+   "organizador": "Grupo Prestativa",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2026-11-26",
+   "fim": "2026-11-26",
+   "cidade": "Volta Redonda",
+   "uf": "RJ",
+   "local": "Hotel Escola Bela Vista, Rua Dezenove-A, 635, Bela Vista",
+   "preco": "Consulte a Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/dia-do-sindico-2026-grupo-prestativa/3617055",
+   "lat": -22.52,
+   "lon": -44.1,
+   "resumo": "Celebração do Dia do Síndico promovida pelo Grupo Prestativa, administradora de condomínios de Volta Redonda. Reúne síndicos para networking, palestras, sorteio de brindes e coquetel."
+  },
+  {
+   "id": "conexao-night-rachkorsky-sp-2026",
+   "nome": "Conexão Night 2026 – 3ª edição",
+   "tipo": "Encontro",
+   "organizador": "Portal Rachkorsky",
+   "publico": [
+    "Síndicos",
+    "Administradoras",
+    "Incorporadoras"
+   ],
+   "inicio": "2026-12-09",
+   "fim": "2026-12-10",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Penumbra Bar",
+   "preco": "Por convite (inscrição sujeita a confirmação)",
+   "gratuito": false,
+   "link": "https://www.sindiconet.com.br/informese/sp-conexao-night-aposta-em-encontros-intimistas-para-aproximar-mercado-condominial",
+   "resumo": "Encontro noturno de networking do Portal Rachkorsky, desdobramento do Conexão Day, em duas noites em São Paulo. Reúne síndicos, administradores, incorporadores e fornecedores, com música e sem palestras."
   }
  ]
 }
