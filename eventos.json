@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-09T13:49:38-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-10T07:50:09-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5282,6 +5282,81 @@
    "lat": -29.17,
    "lon": -51.52,
    "resumo": "Fórum realizado no Dia do Síndico pela Tomasi Condomínios na Serra Gaúcha, voltado a síndicos e gestores condominiais. Nesta edição estreou uma feira de negócios com fornecedores do setor."
+  },
+  {
+   "id": "gestao-jardinagem-sindicos-sjp-2026",
+   "nome": "Gestão de Jardinagem para Síndicos",
+   "tipo": "Workshop",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2026-12-12",
+   "fim": "2026-12-12",
+   "cidade": "São José dos Pinhais",
+   "uf": "PR",
+   "local": "Alameda Bom Pastor",
+   "preco": "Consulte a Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/gestao-de-jardinagem-para-sindicos/3665855",
+   "lat": -25.535,
+   "lon": -49.206,
+   "resumo": "Encontro presencial em São José dos Pinhais sobre a gestão de jardins e áreas verdes em condomínios. Voltado a síndicos que cuidam da manutenção paisagística dos prédios."
+  },
+  {
+   "id": "sindicas-em-movimento-brasilia-2026",
+   "nome": "Síndicas em Movimento – Liderança na Gestão Condominial",
+   "tipo": "Encontro",
+   "organizador": "Síndicas em Movimento",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-12-16",
+   "fim": "2026-12-16",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "local": "Ed. Plínio Cantanhede, QI 31, Bl 03, Guará II (local sujeito a confirmação)",
+   "preco": "Consulte a Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/sindicas-em-movimento-lideranca-na-gestao-condominial/3657466",
+   "resumo": "Encontro especial do grupo Síndicas em Movimento com a Academia do Síndico, no Guará. Para síndicos e gestores condominiais, com sessão interativa e palestra sobre liderança, comunicação e gestão de conflitos."
+  },
+  {
+   "id": "sind-christmas-sindhub-floripa-2026",
+   "nome": "Sind Christmas 2026 – Happy Hour",
+   "tipo": "Encontro",
+   "organizador": "SindHub",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2026-12-10",
+   "fim": "2026-12-10",
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "local": "Wooden Tap Beer, Travessa Albertina Ganzo, 33, Centro",
+   "preco": "Por consumação; consulte a Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/sind-christmas-happy-hour/3648401",
+   "resumo": "Happy hour de fim de ano do SindHub – O Espaço do Síndico, em Florianópolis. Reúne síndicos, administradoras e parceiros do mercado condominial para networking e celebração do ano."
+  },
+  {
+   "id": "papo-com-sindico-centrimoveis-rj-2027",
+   "nome": "Papo com Síndico Centrimóveis + GetNinjas Preço Fechado",
+   "tipo": "Encontro",
+   "organizador": "Centrimóveis",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2027-01-27",
+   "fim": "2027-01-27",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "local": "Rua Conde de Bonfim, 289, Tijuca (a página também cita 28/01; confirme a data)",
+   "preco": "Consulte a Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/papo-com-sindico-centrimoveis-apresentacao-getninjas-preco-fechado/3677491",
+   "resumo": "Café da manhã da administradora Centrimóveis com síndicos na Tijuca. Inclui apresentação do serviço GetNinjas Preço Fechado, que conecta moradores a profissionais, e networking."
   }
  ]
 }
