@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-10T13:45:27-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-11T07:55:42-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5397,6 +5397,25 @@
    "gratuito": false,
    "link": "https://www.sindiconet.com.br/informese/sp-conexao-night-aposta-em-encontros-intimistas-para-aproximar-mercado-condominial",
    "resumo": "Encontro noturno de networking do Portal Rachkorsky, desdobramento do Conexão Day, em duas noites em São Paulo. Reúne síndicos, administradores, incorporadores e fornecedores, com música e sem palestras."
+  },
+  {
+   "id": "conexao-sindiconet-2027",
+   "nome": "Conexão SíndicoNet 2027",
+   "tipo": "Encontro",
+   "organizador": "SíndicoNet",
+   "publico": [
+    "Síndicos",
+    "Administradoras"
+   ],
+   "inicio": "2027-04-09",
+   "fim": "2027-04-09",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Jardim Nacional, Conjunto Nacional, Av. Paulista, 2073",
+   "preco": "Ingressos pagos na Sympla (consulte valores)",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/conexao-sindiconet-2027/3680736",
+   "resumo": "Encontro anual do SíndicoNet em São Paulo, com plenária e trilhas temáticas sobre gestão condominial. Voltado a síndicos, administradoras e profissionais do mercado condominial, com networking ao longo do dia."
   }
  ]
 }
