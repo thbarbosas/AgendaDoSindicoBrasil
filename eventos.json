@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-11T13:55:23-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-12T07:55:34-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5416,6 +5416,26 @@
    "gratuito": false,
    "link": "https://www.sympla.com.br/evento/conexao-sindiconet-2027/3680736",
    "resumo": "Encontro anual do SíndicoNet em São Paulo, com plenária e trilhas temáticas sobre gestão condominial. Voltado a síndicos, administradoras e profissionais do mercado condominial, com networking ao longo do dia."
+  },
+  {
+   "id": "confraria-sindicos-diamantes-sao-jose-2026",
+   "nome": "Confraria dos Síndicos Diamantes (Grande Florianópolis)",
+   "tipo": "Encontro",
+   "organizador": "Síndicos de Valor",
+   "publico": [
+    "Síndicos"
+   ],
+   "inicio": "2026-11-19",
+   "fim": "2026-11-19",
+   "cidade": "São José",
+   "uf": "SC",
+   "local": "Espaço Síndicos de Valor, Rua Adhemar da Silva, 1146, Casa Roxa",
+   "preco": "Valor não informado na Sympla",
+   "gratuito": false,
+   "link": "https://www.sympla.com.br/evento/confraria-dos-sindicos-diamantes/3632509",
+   "lat": -27.6,
+   "lon": -48.63,
+   "resumo": "Almoço de networking do Síndicos de Valor em São José (SC), na Grande Florianópolis. Encontro descontraído para síndicos da região trocarem experiências e ampliarem contatos."
   }
  ]
 }
