@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-12T14:01:12-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-13T07:55:53-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h43 e às 13h43 (horário de Brasília)",
   "observacao": "Datas, locais e preços conforme os sites oficiais e a imprensa do setor. Confirme sempre no link de inscrição antes de comprar."
  },
@@ -5436,6 +5436,27 @@
    "lat": -27.6,
    "lon": -48.63,
    "resumo": "Almoço de networking do Síndicos de Valor em São José (SC), na Grande Florianópolis. Encontro descontraído para síndicos da região trocarem experiências e ampliarem contatos."
+  },
+  {
+   "id": "gri-residencial-brasil-2027",
+   "nome": "GRI Residencial Brasil 2027",
+   "tipo": "Encontro",
+   "organizador": "GRI Institute",
+   "publico": [
+    "Incorporadoras"
+   ],
+   "inicio": "2027-04-14",
+   "fim": "2027-04-14",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "SP Hall",
+   "preco": "Participação por inscrição no GRI Institute (valor não divulgado)",
+   "gratuito": false,
+   "link": "https://www.griinstitute.org/realestate/event/gri-residencial-brasil-2027_5601",
+   "tags": [
+    "Construção"
+   ],
+   "resumo": "12ª edição do encontro do GRI Institute sobre o mercado residencial brasileiro. Reúne incorporadoras, investidores e bancos para debater crédito imobiliário, funding, habitação e novas tendências."
   }
  ]
 }
